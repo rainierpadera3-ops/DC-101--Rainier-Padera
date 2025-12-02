@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Event Registration System</h1>
+
+  <section class="events-section">
+    <div class="section-header">
+      <h2>Available Events</h2>
+      <button id="refreshEventsBtn" type="button">Refresh Events</button>
+    </div>
+    <div id="eventsList" class="events-list">
+      <!-- Events will be loaded here -->
+    </div>
+    <p id="eventsMessage" class="message"></p>
+  </section>
+
+  <section class="registration-section">
+    <h2>Register for an Event</h2>
+    <form id="registrationForm">
+      <label>
+        Select Event
+        <select id="eventSelect" required>
+          <option value="">-- load events first --</option>
+        </select>
+      </label>
+
+      <label>
+        Full Name
+        <input type="text" id="fullName" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="email" required>
+      </label>
+
+      <button type="submit">Register</button>
+    </form>
+    <p id="registrationMessage" class="message"></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
